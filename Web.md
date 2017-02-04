@@ -1,4 +1,4 @@
-In this folder you'll find all the files for the statistic site.
+The web folder you'll find all the files for the statistic site.
 In the site there are six sections:
 - "Numeri": shows an Italy map. Every region is coloured based on the number of structures in the database. The darker they are, more structure are in the database. The are two more type of visualization:
        - "Strutture/Popolazione": shows the number of structures per 1000 inhabitants,
