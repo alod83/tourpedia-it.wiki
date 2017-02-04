@@ -1,6 +1,6 @@
 Welcome to the Tour-Pedia.it wiki!
 
-These repository has the object to create an italian portal for tourism observation.
+This repository has the object to create an italian portal for tourism observation.
 First of all, the user will be able to consult a database constantly updated of all the accomodation facilities on the italian territory. The database is automatically updated through a software that gets all the datas from the open data released from public amministration.
 The user can also consult a web portal that contains the results of a statistic study made during the development of this project. 
 In the end, is also possible to use a first version of the web application that let the user research the structure in a city and see where they are located on a map.
