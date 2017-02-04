@@ -1,4 +1,4 @@
-The web folder you'll find all the files for the statistic site.
+The `web` folder you'll find all the files for the statistic site.
 
 In the site there are six sections:
 
