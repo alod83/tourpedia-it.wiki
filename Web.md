@@ -22,4 +22,4 @@ In the site there are six sections:
 
 It gets datas from the global dataset, so it's necessary to first create it using the initialize.php file in the update folder.
 
-It uses bootstrap and jQuery libraries. Php and MySQL are necessary to run it.
+It uses bootstrap and jQuery libraries. Php, MongoDB and MySQL are necessary to run it.
