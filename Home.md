@@ -12,3 +12,15 @@ In the project there are three folders that represent the three sections:
 - `web`: the files for the statistic portal,
 - `update`: the software that initializes and updates the global database,
 - `app`: the web application that uses the global database and shows all the structures in it.
+
+## Prerequisites
+* PHP >= 5.5
+* [Mongo DB](https://www.mongodb.com)
+
+## License
+[Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+
+## Getting the source
+Get the code by forking the GitHub repository and cloning your fork, or directly clone the main repository:
+
+`git clone git@github.com:alod83/tourpedia-it.git`
