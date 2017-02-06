@@ -1,6 +1,8 @@
 The `web` folder contains all the files for the statistic site.
 
-In the site there are six sections:
+In the site there are eight sections:
+
+- "Mappa": it links to the web application that let the user search for the structures in a city and see them on a Google Map,
 
 - "Numeri": shows an Italy map. Every region is coloured based on the number of structures in the database. The darker they are, more structure are in the database. The are two more type of visualization:
        - "Strutture/Popolazione": shows the number of structures per 1000 inhabitants,
@@ -15,6 +17,8 @@ In the site there are six sections:
        - the number of structures in the database,
        - the last update date of the open data,
        - the open data license,
+
+- "Licenza": info about the distribution license and where the open data has been taken from.
 
 - "Contatti": e-mails of the developer of the project,
 
