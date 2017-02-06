@@ -24,3 +24,6 @@ In the project there are three folders that represent the three sections:
 Get the code by forking the GitHub repository and cloning your fork, or directly clone the main repository:
 
 `git clone git@github.com:alod83/tourpedia-it.git`
+
+## Credits
+This project was implemented by Giacomo Gregori as a thesis work, under the supervision of [Andrea Marchetti](http://www.iit.cnr.it/andrea.marchetti) and [Angelica Lo Duca](http://www.iit.cnr.it/angelica.loduca)
