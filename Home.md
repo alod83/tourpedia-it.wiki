@@ -2,11 +2,11 @@ Welcome to the Tour-Pedia wiki!
 
 This repository contains the code of [Tourpedia](http://tour-pedia.org/it), the Italian portal of tourism, based on open data.
 The main goal of Tourpedia is to create an italian portal for tourism observation.
-Firstly, the user is able to consult a database constantly updated of all the accomodation facilities on the italian territory. The database is automatically updated through a software that gets all the data from the open data released from public amministration.
+Firstly, the user is able to consult a database constantly updated of all the accomodation facilities and tourist attractions on the italian territory. The database is automatically updated through a software that gets all the data from the open data released from public amministration.
 
 The user can also consult a web portal that contains the results of a statistic study made during the development of this project. 
 
-Tourpedia provides a first version of the web application that let the user search the structure in a city and see where they are located on a map.
+Tourpedia provides a first version of the web application that let the user search the accomodation facilities in a city and see where they are located on a map.
 
 In the project there are three folders that represent the three sections:
 - `web`: the files for the statistic portal,
